@@ -167029,11 +167029,11 @@
     },
     "Sticker | TeSeS | Antwerp 2022": {
         "steam": {
-            "last_24h": 0.03416666666666667,
-            "last_7d": 0.03298347107438016,
-            "last_30d": 0.03269765258215959,
-            "last_90d": 0.03365483071841461,
-            "last_ever": 0.03
+            "last_24h": 0.03966666666666666,
+            "last_7d": 0.03160416666666666,
+            "last_30d": 0.033048648648648656,
+            "last_90d": 0.03508681672025727,
+            "last_ever": 0.043
         }
     },
     "Sticker | TeSeS | Austin 2025": {
@@ -179183,11 +179183,11 @@
     },
     "Sticker | cadiaN (Glitter) | Antwerp 2022": {
         "steam": {
-            "last_24h": 0.09675,
-            "last_7d": 0.1072857142857143,
-            "last_30d": 0.13595744680851068,
-            "last_90d": 0.14918858954041198,
-            "last_ever": 0.1
+            "last_24h": 0.065,
+            "last_7d": 0.06520000000000001,
+            "last_30d": 0.0783,
+            "last_90d": 0.07939067055393588,
+            "last_ever": 0.065
         }
     },
     "Sticker | cadiaN (Glitter) | Paris 2023": {
@@ -179212,9 +179212,9 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 10.23,
-            "last_90d": 9.419083333333335,
-            "last_ever": 10.23
+            "last_30d": null,
+            "last_90d": 7.621999999999999,
+            "last_ever": 5.38
         }
     },
     "Sticker | cadiaN (Gold) | London 2018": {
@@ -179255,11 +179255,11 @@
     },
     "Sticker | cadiaN (Holo) | Antwerp 2022": {
         "steam": {
-            "last_24h": 1.416,
-            "last_7d": 1.458375,
-            "last_30d": 1.525304347826087,
-            "last_90d": 1.6661829268292685,
-            "last_ever": 1.416
+            "last_24h": null,
+            "last_7d": null,
+            "last_30d": 1.22475,
+            "last_90d": 1.301921052631579,
+            "last_ever": 1.04
         }
     },
     "Sticker | cadiaN (Holo) | Paris 2023": {
@@ -179291,11 +179291,11 @@
     },
     "Sticker | cadiaN | Antwerp 2022": {
         "steam": {
-            "last_24h": 0.04,
-            "last_7d": 0.03521739130434784,
-            "last_30d": 0.03551562500000001,
-            "last_90d": 0.0523439522150324,
-            "last_ever": 0.04
+            "last_24h": 0.032875,
+            "last_7d": 0.03211864406779662,
+            "last_30d": 0.033836734693877525,
+            "last_90d": 0.034067729083665316,
+            "last_ever": 0.031
         }
     },
     "Sticker | cadiaN | London 2018": {
@@ -206307,11 +206307,11 @@
     },
     "Sticker | stavn (Glitter) | Antwerp 2022": {
         "steam": {
-            "last_24h": 0.067,
-            "last_7d": 0.06630769230769232,
-            "last_30d": 0.0708279569892473,
-            "last_90d": 0.07300000000000001,
-            "last_ever": 0.066
+            "last_24h": 0.037,
+            "last_7d": 0.062875,
+            "last_30d": 0.07387755102040816,
+            "last_90d": 0.07888624338624338,
+            "last_ever": 0.037
         }
     },
     "Sticker | stavn (Glitter) | Paris 2023": {
@@ -206336,9 +206336,9 @@
         "steam": {
             "last_24h": null,
             "last_7d": null,
-            "last_30d": 2.0385714285714287,
-            "last_90d": 2.0415,
-            "last_ever": 2.212
+            "last_30d": 1.397909090909091,
+            "last_90d": 1.455161290322581,
+            "last_ever": 1.221
         }
     },
     "Sticker | stavn (Gold) | Paris 2023": {
@@ -206371,10 +206371,10 @@
     "Sticker | stavn (Holo) | Antwerp 2022": {
         "steam": {
             "last_24h": null,
-            "last_7d": 0.7502,
-            "last_30d": 0.7554761904761905,
-            "last_90d": 0.8291562499999999,
-            "last_ever": 0.82
+            "last_7d": 0.307,
+            "last_30d": 0.4193888888888889,
+            "last_90d": 0.5319807692307694,
+            "last_ever": 0.26
         }
     },
     "Sticker | stavn (Holo) | Paris 2023": {
